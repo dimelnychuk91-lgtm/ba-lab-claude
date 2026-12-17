@@ -1,6 +1,6 @@
 # BA-Lab: a business analysis workflow with Claude, on a test product
 
-My own framework for doing business analysis with an AI assistant, built and tested end to end on a **fictional product**: a bus ticket marketplace and one feature, *online ticket refund*.
+My framework for doing business analysis with an AI assistant (inspired by [an article on DOU](docs/framework.md)), built and tested end to end on a **fictional product**: a bus ticket marketplace and one feature, *online ticket refund*.
 
 The goal was not a polished spec. It was to see whether a BA workflow with an AI agent can stay **traceable** (every statement has a source), **honest** (AI guesses never pass as agreed facts) and **controllable** (when the agent makes a mistake, a rule fixes it and a test shows whether the fix worked).
 
@@ -10,7 +10,7 @@ The goal was not a polished spec. It was to see whether a BA workflow with an AI
 
 | Folder | What | Start here |
 |---|---|---|
-| `docs/` | the approach the lab is built on, with a link to the original article (in Ukrainian) | [framework.md](docs/framework.md) |
+| `docs/` | where the idea came from and what the lab added, with a link to the article (in Ukrainian) | [framework.md](docs/framework.md) |
 | `CLAUDE.md` | system prompt of the lab: role, sources of truth, rules for statuses, assumptions and edits | [CLAUDE.md](CLAUDE.md) |
 | `context/` | the product context the agent answers from | [product_context.md](context/product_context.md) |
 | `elicitation/` | meeting transcripts (role-played) and meeting prep | [2026-12-09_po_meeting.md](elicitation/2026-12-09_po_meeting.md) |

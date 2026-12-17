@@ -4,7 +4,9 @@ My framework for doing business analysis with an AI assistant (inspired by [an a
 
 The goal was not a polished spec. It was to see whether a BA workflow with an AI agent can stay **traceable** (every statement has a source), **honest** (AI guesses never pass as agreed facts) and **controllable** (when the agent makes a mistake, a rule fixes it and a test shows whether the fix worked).
 
-> **Framing.** This is a test product, not client work. I played the client roles (product owner, head of support) from six years of experience in bus travel tech, so the domain edge cases are realistic. Nothing here comes from an employer or a client. All artifacts are in Ukrainian; this README is the English entry point.
+**One chain, end to end.** The head of support said a refund counts as stuck if the money has not arrived within 3 working days and nothing is wrong on our side ([transcript, П11](elicitation/2026-12-09_support_stuck_refunds.md)). That became rule BR-19 in the [product context](context/product_context.md), then check RC-12 in the [reconciliation plan](data/recon_plan_refund.md), then the status `зависло` (stuck) in the reconciliation mart. Today a passenger has to complain before support notices a stuck refund; with this check the data catches it first.
+
+> **Framing.** This is a test product, not client work. I played the client roles (product owner, head of support) from six years of experience in bus travel tech, so the domain edge cases are realistic. Nothing here comes from an employer or a client. All artifacts are in Ukrainian; this README is the English entry point. The lab ran from 4 to 17 December 2026.
 
 ## What is in the repo
 

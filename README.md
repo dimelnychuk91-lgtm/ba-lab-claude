@@ -1,5 +1,7 @@
 # BA-Lab: a business analysis workflow with Claude, on a test product
 
+> **English version** of all artifacts (translation): https://github.com/dimelnychuk91-lgtm/ba-lab-claude-en
+
 My framework for doing business analysis with an AI assistant (inspired by [an article on DOU](docs/framework.md)), built and tested end to end on a **fictional product**: a bus ticket marketplace and one feature, *online ticket refund*.
 
 The goal was not a polished spec. It was to see whether a BA workflow with an AI agent can stay **traceable** (every statement has a source), **honest** (AI guesses never pass as agreed facts) and **controllable** (when the agent makes a mistake, a rule fixes it and a test shows whether the fix worked).

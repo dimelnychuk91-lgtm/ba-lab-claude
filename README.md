@@ -10,6 +10,7 @@ The goal was not a polished spec. It was to see whether a BA workflow with an AI
 
 | Folder | What | Start here |
 |---|---|---|
+| `docs/` | the approach the lab is built on, with a link to the original article (in Ukrainian) | [framework.md](docs/framework.md) |
 | `CLAUDE.md` | system prompt of the lab: role, sources of truth, rules for statuses, assumptions and edits | [CLAUDE.md](CLAUDE.md) |
 | `context/` | the product context the agent answers from | [product_context.md](context/product_context.md) |
 | `elicitation/` | meeting transcripts (role-played) and meeting prep | [2026-12-09_po_meeting.md](elicitation/2026-12-09_po_meeting.md) |

@@ -31,4 +31,4 @@
 
 ## Формат AC
 
-- EARS (розбір у `../../learning/ba_claude/ba_claude_framework.md`, частина 3.1) або Given/When/Then. Обираємо на етапі 4.
+- EARS (шаблони в `docs/framework.md`) або Given/When/Then. Обираємо на етапі 4.

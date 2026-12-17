@@ -1,0 +1,6 @@
+R1=v0.4 run1
+R2=no-skill run1
+R3=v0.2 run1
+R4=v0.2 run2
+R5=v0.4 run2
+R6=no-skill run2

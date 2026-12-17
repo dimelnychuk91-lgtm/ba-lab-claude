@@ -21,7 +21,7 @@ The goal was not a polished spec. It was to see whether a BA workflow with an AI
 | `data/` | data BA part: source-to-target mapping and reconciliation plan | [recon_plan_refund.md](data/recon_plan_refund.md) |
 | `eval/` | how agent behaviour is controlled: changelog and a skill test | [results.md](eval/elicitation-analysis/results.md) |
 | `.claude/skills/` | 7 skills, one per BA activity | see below |
-| `lab_log.md` | what was done at each stage and what I learned | [lab_log.md](lab_log.md) |
+| `lab_log.md` | what was done at each stage and how long it took | [lab_log.md](lab_log.md) |
 
 ## The workflow
 

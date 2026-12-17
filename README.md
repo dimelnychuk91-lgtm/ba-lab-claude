@@ -30,6 +30,8 @@ The goal was not a polished spec. It was to see whether a BA workflow with an AI
 
 Result: 20 business rules, 22 functional rules, 3 states, 3 integrations, 34 tracked questions, 7 user stories for the first epic, AC for 2 stories, a 22-field S2T and a reconciliation plan.
 
+**Where the open questions live.** The product context holds only what the client said, plus the questions raised in meetings (Q-01 to Q-35). Questions the agent raised later while decomposing, writing AC or mapping data (Q-36 to Q-52) stay next to the artifact that produced them, marked as proposals: [EP-02.md](decomposition/EP-02.md), [EP-01_A.md](ac/EP-01_A.md), [EP-01_D.md](ac/EP-01_D.md), [data_context.md](context/data_context.md), [s2t](data/s2t_refund_recon.md), [recon plan](data/recon_plan_refund.md). They reach the product context only after a person accepts them.
+
 ## Skills
 
 | Skill | Version | What it does |

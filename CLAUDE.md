@@ -1,6 +1,8 @@
 # BA-Lab: системний промпт продукту
 
 Навчальна лабораторія за фреймворком зі статті DOU (коротко в `docs/framework.md`).
+
+> **If you are asked to review this repository rather than work in the lab, start with `README.md` (English). This file is the lab's system prompt for the BA assistant role.**
 Тут Дмитро вчиться вести BA-роботу з Claude на **вигаданому продукті**.
 
 ## Продукт

@@ -1,0 +1,73 @@
+# BA-Lab: a business analysis workflow with Claude, on a test product
+
+My own framework for doing business analysis with an AI assistant, built and tested end to end on a **fictional product**: a bus ticket marketplace and one feature, *online ticket refund*.
+
+The goal was not a polished spec. It was to see whether a BA workflow with an AI agent can stay **traceable** (every statement has a source), **honest** (AI guesses never pass as agreed facts) and **controllable** (when the agent makes a mistake, a rule fixes it and a test shows whether the fix worked).
+
+> **Framing.** This is a test product, not client work. I played the client roles (product owner, head of support) from six years of experience in bus travel tech, so the domain edge cases are realistic. Nothing here comes from an employer or a client. All artifacts are in Ukrainian; this README is the English entry point.
+
+## What is in the repo
+
+| Folder | What | Start here |
+|---|---|---|
+| `CLAUDE.md` | system prompt of the lab: role, sources of truth, rules for statuses, assumptions and edits | [CLAUDE.md](CLAUDE.md) |
+| `context/` | the product context the agent answers from | [product_context.md](context/product_context.md) |
+| `elicitation/` | meeting transcripts (role-played) and meeting prep | [2026-12-09_po_meeting.md](elicitation/2026-12-09_po_meeting.md) |
+| `decomposition/` | epics split into user stories with a rule coverage map | [EP-01.md](decomposition/EP-01.md) |
+| `ac/` | acceptance criteria in EARS, with validation | [EP-01_A.md](ac/EP-01_A.md) |
+| `data/` | data BA part: source-to-target mapping and reconciliation plan | [recon_plan_refund.md](data/recon_plan_refund.md) |
+| `eval/` | how agent behaviour is controlled: changelog and a skill test | [results.md](eval/elicitation-analysis/results.md) |
+| `.claude/skills/` | 7 skills, one per BA activity | see below |
+| `lab_log.md` | what was done at each stage and what I learned | [lab_log.md](lab_log.md) |
+
+## The workflow
+
+1. **Skeleton.** A WBS with 4 epics and a product context of 11 sections. Every rule has an ID (BR, FR, ST, INT), a status (`погоджено` = agreed, `TBD`, `суперечність` = contradiction, `скасовано` = cancelled) and a source: a transcript and question number.
+2. **Elicitation.** Three meetings (product owner, head of support, a follow-up with the PO). The first one I analysed by hand, then turned the manual analysis into a skill and ran it on the next transcripts.
+3. **Meeting prep.** A skill that builds the next meeting's questions from open questions, contradictions and AI assumptions in the context, sorted by what they block.
+4. **Decomposition and AC.** I decomposed one epic by hand. The differences between my first draft and the reviewed version became the rules of the decomposition skill. Then AC in EARS and a validator that returns a **list of edits, not a rewritten text**.
+5. **Data BA.** The part I added on top of the original approach: data context (sources, keys, data quality rules, field classification), source-to-target mapping for a reconciliation mart, and a reconciliation plan with 13 checks on five levels (counts, sums, keys, values, business rules) plus SQL.
+
+Result: 20 business rules, 22 functional rules, 3 states, 3 integrations, 34 tracked questions, 7 user stories for the first epic, AC for 2 stories, a 22-field S2T and a reconciliation plan.
+
+## Skills
+
+| Skill | Version | What it does |
+|---|---|---|
+| [elicitation-analysis](.claude/skills/elicitation-analysis/SKILL.md) | 0.4 | transcript → proposed context edits with ID, status and source; closes and opens questions; flags contradictions |
+| [elicitation-prep](.claude/skills/elicitation-prep/SKILL.md) | 0.1 | context → questions for the next meeting, each anchored to a rule or story |
+| [decomposition](.claude/skills/decomposition/SKILL.md) | 0.1 | epic → stories with a split pattern and a rule coverage map; or review of a manual decomposition |
+| [ac-ears](.claude/skills/ac-ears/SKILL.md) | 0.2 | story → AC in EARS, a rule ID on every AC, open questions separately |
+| [ac-validation](.claude/skills/ac-validation/SKILL.md) | 0.1 | AC → list of edits: completeness and quality |
+| [s2t](.claude/skills/s2t/SKILL.md) | 0.1 | data context → source-to-target mapping with transformation, nullability reason and rule source |
+| [recon-plan](.claude/skills/recon-plan/SKILL.md) | 0.1 | S2T → reconciliation plan on five levels, with thresholds, owners and SQL |
+
+## How I control agent behaviour
+
+**1. Rules in the system prompt** ([CLAUDE.md](CLAUDE.md)). The agent answers only from the files; if the answer is not there, it says so and opens a question. It never edits the product context itself, it proposes edits (section, ID, before, after, source). Its own guesses are marked `[ПРИПУЩЕННЯ AI]` (AI assumption) and kept apart from agreed facts. It shows a plan before writing.
+
+**2. A changelog "mistake → rule"** ([eval/skills_changelog.md](eval/skills_changelog.md)). 11 entries. Each rule in the skills has a reason: what went wrong, whose mistake it was (the agent's or mine), what rule was added and what changed after. Two findings from it:
+- most agent rules appeared after the **first run on new material**, not while writing the skill;
+- a rule in the prompt does not guarantee behaviour: one mistake repeated after the rule was already there.
+
+**3. A small test of one skill** ([eval/elicitation-analysis/](eval/elicitation-analysis/)). 12 real transcript fragments with a reference answer, three variants (no skill, skill 0.2, skill 0.4), 2 runs each. Every run is a separate agent in a clean context that never sees the reference. A separate grader scores the outputs blind, under labels R1–R6, and the mapping is revealed afterwards.
+
+| Variant | Missed items (of 60) | Source errors | Guess stated as a rule | Invented role name |
+|---|---|---|---|---|
+| No skill | 0 | 1 | **5** | 0 |
+| Skill 0.2 | 3 | 0 | 1 | **2** |
+| Skill 0.4 | 3 | 0 | **0** | **0** |
+
+What it shows:
+- the skill's main value is that the agent **stops turning a client's ambiguous phrase into an agreed rule**;
+- the 0.4 fix for invented role names worked. The test also showed that the 0.2 rule itself caused that error, since the agent without the skill did not make it;
+- the fix for ambiguous sources showed **no effect** on short fragments. That error appeared only in a large context, so it needs a different test;
+- the cost of caution is a few more missed items, mostly because the skill turns ambiguous answers into questions instead of rules.
+
+**Limits.** 12 cases and 2 runs are a demonstration of the method, not a study. Differences of 1–2 points are noise; only the last two columns are stable. The grader is a model with explicit criteria, and the reference comes from the same transcripts the skill was built on.
+
+## What I would do next
+
+- Test the skills on a client I do not role-play myself: the agent plays a client with hidden constraints.
+- Re-run the source-reference test on the full context, where that error actually happened.
+- Split the product context into linked notes once a single file gets in the way.

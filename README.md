@@ -72,7 +72,7 @@ What it shows:
 - the newer model makes this mistake less often, but still makes it without the skill;
 - in the case the 0.4 fix was written for, no invented role name appeared on either model.
 
-**Correction, 22 December.** The first version of this test (17 December) was described as running in a clean context. It did not: the agents could see part of my working conversation, including what was being measured. I found it in the agents' logs while preparing the comparison with a new model, and re-ran everything in isolation. The main conclusion held. One did not: I had written that skill 0.2 itself caused the invented role names, but Opus 5.5 makes that mistake without any skill too. The old test is [kept and marked](eval/elicitation-analysis/results_2026-12-17.md).
+**Correction, 22 December.** The first version of this test (17 December) was described as running in a clean context. It did not: the agents could see part of my working conversation, including what was being measured. It came up in the agents' logs while the comparison with a new model was being prepared, and everything was re-run in isolation. The main conclusion held. One did not: I had written that skill 0.2 itself caused the invented role names, but Opus 5.5 makes that mistake without any skill too. The old test is [kept and marked](eval/elicitation-analysis/results_2026-12-17.md).
 
 **Limits.** 12 cases and 2 runs demonstrate the method, they are not a study. Differences of 1–2 points are noise. The graders are models with explicit criteria, and the reference comes from the same transcripts the skill was built on.
 

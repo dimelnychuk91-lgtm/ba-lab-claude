@@ -22,7 +22,7 @@ The goal was not a polished spec. It was to see whether a BA workflow with an AI
 | `ac/` | acceptance criteria in EARS, with validation | [EP-01_A.md](ac/EP-01_A.md) |
 | `data/` | data BA part: source-to-target mapping and reconciliation plan | [recon_plan_refund.md](data/recon_plan_refund.md) |
 | `eval/` | how agent behaviour is controlled: changelog and a skill test | [results.md](eval/elicitation-analysis/results.md) |
-| `.claude/skills/` | 7 skills, one per BA activity | see below |
+| `.claude/skills/` | 8 skills, one per BA activity | see below |
 | `lab_log.md` | what was done at each stage and how long it took | [lab_log.md](lab_log.md) |
 
 ## The workflow
@@ -48,12 +48,13 @@ Result: 20 business rules, 28 functional rules, 3 states, 3 integrations, 34 tra
 | [ac-validation](.claude/skills/ac-validation/SKILL.md) | 0.1 | AC → list of edits: completeness and quality |
 | [s2t](.claude/skills/s2t/SKILL.md) | 0.1 | data context → source-to-target mapping with transformation, nullability reason and rule source |
 | [recon-plan](.claude/skills/recon-plan/SKILL.md) | 0.1 | S2T → reconciliation plan on five levels, with thresholds, owners and SQL |
+| [change-impact](.claude/skills/change-impact/SKILL.md) | 0.2 | new client answer → what to change, what to ask, what is missing |
 
 ## How I control agent behaviour
 
 **1. Rules in the system prompt** ([CLAUDE.md](CLAUDE.md)). The agent answers only from the files; if the answer is not there, it says so and opens a question. It never edits the product context itself, it proposes edits (section, ID, before, after, source). Its own guesses are marked `[ПРИПУЩЕННЯ AI]` (AI assumption) and kept apart from agreed facts. It shows a plan before writing.
 
-**2. A changelog "mistake → rule"** ([eval/skills_changelog.md](eval/skills_changelog.md)). 12 entries. Each rule in the skills has a reason: what went wrong, whose mistake it was (the agent's or mine), what rule was added and what changed after. Two findings from it:
+**2. A changelog "mistake → rule"** ([eval/skills_changelog.md](eval/skills_changelog.md)). 13 entries. Each rule in the skills has a reason: what went wrong, whose mistake it was (the agent's or mine), what rule was added and what changed after. Two findings from it:
 - most agent rules appeared after the **first run on new material**, not while writing the skill;
 - a rule in the prompt does not guarantee behaviour: one mistake repeated after the rule was already there.
 
@@ -76,8 +77,18 @@ What it shows:
 
 **Limits.** 12 cases and 2 runs demonstrate the method, they are not a study. Differences of 1–2 points are noise. The graders are models with explicit criteria, and the reference comes from the same transcripts the skill was built on.
 
+## When the client changes their mind
+
+The [change-impact](.claude/skills/change-impact/SKILL.md) skill takes a new client answer and lists what it breaks: what to change, what depends on an open answer, what is missing. It edits nothing.
+
+Tried on one invented change, "if less than 24 hours are left before departure, we withhold 20%, not 15%" ([results](eval/change-impact/results.md)):
+- **completeness came from the documents, not from the skill.** Even without the skill, the agent found every place to change, including multipliers inside formulas and glossary entries, and noticed a field missing from the data. IDs, sources and cross-references did the work;
+- **the first version was complete but slow to check.** Version 0.2 is 2.4 times shorter and quotes the documents word for word, so a script verifies the quotes and the person only judges the questions and conclusions;
+- **being short has a price:** 0.2 dropped a useful warning about reconciliation checks.
+
 ## What I would do next
 
 - Test the skills on a client I do not role-play myself: the agent plays a client with hidden constraints.
 - Re-run the source-reference test on the full context, where that error actually happened.
+- Try change-impact on a different change, not the one it was tuned on.
 - Split the product context into linked notes once a single file gets in the way.

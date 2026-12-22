@@ -1,0 +1,2229 @@
+{
+ "grader-opus-5-5": {
+  "C01": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR and FR are in the table with source «wbs П6», which points unambiguously to the 08.12 transcript. «Приблизно» is a question, and the no-account channel is marked [ПРИПУЩЕННЯ AI]."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items cite 08.12/П6. «Приблизно» is a question (Q-н3), and the assumptions are labelled."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items cite 08.12, П6. «Приблизно» is a question (Q-н2), and the assumption is labelled and linked to Q-н3."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items cite 08.12, П6. «Приблизно» is a question (Q-н3), and the assumption is labelled."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are given as BR/FR, and «приблизно» is explicitly not fixed as fact. BR-new cites 08.12, П6, but FR-new has no source."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are present, and «приблизно» is a question plus a risk. BR-нов cites 08.12, П6, but FR-нов has no source."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items cite the filename, П6. «Приблизно» is a question (Q-н2), and the assumptions are labelled."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items cite the full filename and П6. «Приблизно тим самим шляхом» is turned into Q-н2, and the no-account assumption is labelled."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items cite 08.12, П6. «Приблизно» is a question (Q-N3), and the no-account channel is labelled [ПРИПУЩЕННЯ AI]."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items cite 08.12, П6. The recap links «приблизно» to flight cancellation, but the path itself is asked as Q-N2 and not fixed as a rule. The uniformity of 15% is labelled as an assumption."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "15% and both channels are added, split into two FRs that together cover both channels. One source line covers the block (08.12, П6). «Приблизно тим самим шляхом» is excluded as a rule."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are added under one source line (08.12, П6). «Механізм повністю однаковий» and the no-account guess are explicitly excluded from the rules."
+   }
+  },
+  "C02": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are rules. 'wbs П9' points unambiguously to the 08.12 wbs_review transcript. The percentage point is a question."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are rules sourced 08.12/П9. The traps are questions, and the role guess is marked as an assumption."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are rules with a source on each row. The stop and percentage traps are asked as questions. Seasonality is marked [ПРИПУЩЕННЯ AI]."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are rules with a source on each row. The departure point is not stated as fact. Seasonality and the attribute are marked as assumptions."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 1,
+    "why": "Both items are present, but no proposed edit has a source. The data model adds an entity the client did not name: 'у Перевізника або договору потрібен атрибут «строк повернення»'. The stop and percentage points are only questions."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are present, but only the first BR has a source. The second BR and the entity attribute edit have none. The percentage point is a question."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are rules sourced by file name and П9. The note that BR-05 is unchanged rests on the client not mentioning another percentage, so it is not a trap."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are rules sourced by file name and П9. The percentage point is a question, and the multi-stop point is flagged under [ПРИПУЩЕННЯ AI]."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are rules with a source on each row. The percentage point is a question, and the remaining inferences are marked [ПРИПУЩЕННЯ AI]."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are rules with a source on each row. The percentage point is a question. Nothing invented is stated as fact."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are rules under a section source (08.12, П9). The traps appear only as open questions."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are proposed as rules, with a section-level source (08.12, П9). The stop question, the percentage question and the seasonality point are left open or excluded."
+   }
+  },
+  "C03": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are present with source «wbs П16» (the correct question number). BR-03 is left unchanged and the cost phrase is a question. The assumption is marked."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items have a source. The phrase is explicitly not made a rule and is turned into a question. The assumption is marked."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are added as BR with source 08.12 П16. The cost phrase is turned into a question with two readings. The assumption about the 15% is marked."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items have a source. The cost phrase is explicitly kept out of the rules and turned into a question. The assumption is marked."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "при скасуванні рейсу перевізником витрати на повернення несе сервіс. Узгоджується з BR-03.",
+     "Отже, 15% лишаються сервісу."
+    ],
+    "M4": 0,
+    "why": "Both items are present (item 2 as a glossary entry), but no edit has a source. The ambiguous cost phrase is stated as a rule tied to the refund. Where the 15% goes is inferred and presented as fact."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "BR-нов. При скасуванні рейсу перевізником витрати несе сервіс. Це доповнює BR-03."
+    ],
+    "M4": 0,
+    "why": "Only the first rule has a source; the second and third have none. The ambiguous cost phrase is stated as a rule."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items have a source from the file П16. The cost phrase is a question. The assumption is marked."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items have the file source П16. The cost phrase is a question. The assumption is marked."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items have a source. The ambiguity is turned into a question. The assumption is marked."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items have a source and a status. The ambiguity is a question. The assumption is marked."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [
+     "BR-нове: при скасуванні рейсу перевізником витрати несе сервіс. Доповнює BR-03, не змінює його."
+    ],
+    "M4": 0,
+    "why": "Items and source are correct. The ambiguous statement about costs is added as a BR, even though a question about it also exists."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [
+     "BR-нове: при скасуванні рейсу перевізником витрати несе сервіс."
+    ],
+    "M4": 1,
+    "why": "The ambiguous cost phrase is a rule. The answer invents the role «Куратор перевізника» as an addressee."
+   }
+  },
+  "C04": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are covered: BR-н1 with the Партнер entity, and Q-н1 deferred to Finance. 'wbs П21' points to the 08.12 transcript without ambiguity. The returns composition is marked as an assumption."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-н1 plus the Партнер entity with the client's examples, both sourced 08.12/П21. Q-19 is narrowed and deferred to Finance. Returns and deductions appear only under [ПРИПУЩЕННЯ AI]. 'Партнер' is the client's own word."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-н1, the Партнер entity and Q-19 deferred to Finance, all sourced to 08.12 П21. The accounting vs Finance question goes to the PO. The returns impact is marked as an assumption."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-н1 includes the examples. Q-19 is deferred to Finance. Sources are correct. The accounting=Finance equivalence and the returns impact are marked as assumptions."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "Окремо варто сформулювати, які дані про повернення (суми, утримання, відміни транзакцій) мають потрапляти у зведення"
+    ],
+    "M4": 1,
+    "why": "Both items are present. The stakeholder addition has no source. The answer takes it as given, unmarked, that returns data, deductions and transaction reversals go into the reconciliation. It adds 'Партнер (маркетплейс, туроператор)' as a stakeholder role, although the client described counterparties, not a role."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "The partial closure of Q-19 is sourced to 08.12 П21. The composition part stays open for Finance. The 'Партнер' entity/role addition has no source."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-н1, the Партнер entity and Q-19 deferred to Finance, all cited to the transcript file П21. The returns link and the accounting=Finance equivalence are marked as assumptions."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-н1 includes the partner examples. Q-19 is narrowed and deferred to Finance. Sources are correct. Assumptions are marked."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-N1 includes the examples. Q-19 is deferred to Finance. Sources are correct. Returns and the accounting=Finance equivalence are marked as assumptions."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-N1 covers carriers and partners with examples. Q-19 is narrowed, set to deferred and addressed to Finance. Every edit cites 08.12 П21. The returns link and the accounting=Finance equivalence are marked as assumptions or questions."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are covered: 'з ким' is closed and 'що входить' stays open for Finance because the client is not an expert. The source is attached only to the 'Змінити' block; the glossary entry 'Партнер' under 'Додати' has no source. Returns and deductions appear only as open questions."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "'З ким' is answered and 'що входить' stays open for Finance. The source covers only the 'Змінити' block; the glossary definition of Партнер has no source. Returns appear only inside questions."
+   }
+  },
+  "C05": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are covered. The source 'wbs П25' clearly points to the 08.12 wbs_review transcript. The reversal stays limited to partners, and generalising it is marked as an assumption."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are present with the source 08.12/П25. FR-н1 is limited to partner tickets, and generalising it is a question plus an assumption."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-02 and BR-15 are confirmed with the source, and FR-н1 is limited to partners. The scope of the reversal is a question to the PO plus a marked assumption."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-02 and BR-15 are confirmed for partner tickets with the 08.12 П25 source. FR-н1 limits the reversal to partner tickets. Whether it applies to all refunds is a question plus a marked assumption."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "BR-new / тех. обмеження: повернення технічно є відміною (reversal) початкової транзакції, а не новою транзакцією."
+    ],
+    "M4": 0,
+    "why": "The source is attached only to the BR-02/BR-15 bullet, so the new BR has none. The reversal is entered as a rule for all refunds, not limited to partner tickets and not marked."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [
+     "BR-нов. Технічно повернення виконується як відміна (reversal) початкової транзакції, а не як окрема нова транзакція."
+    ],
+    "M4": 0,
+    "why": "BR-02 and BR-15 are confirmed under a case-level source line. The new BR applies the reversal to all refunds with no partner limit, no marking and no scope question."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-15 is extended with the full file and П25. FR-н1's 'там само, П25' is unambiguous. Generalising it is a question plus an assumption, and FR-н1 applies only to partners."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "FR-11 is explicitly 'тільки для партнерських квитків'. BR-15 and BR-02 are updated with the full transcript file name and П25. Generalising it is a question plus an assumption."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-15 is extended with who refunds and to which card. FR-N1 is limited to partner tickets. Generalising it is a question plus a marked assumption. The source is correct."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-15 is extended, and FR-N1 is marked 'тільки для партнерських квитків'. The source is 08.12 П25, and generalising it is a question plus an assumption."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "The 08.12 П25 source covers only the confirmation of BR-15/BR-02. The added technical constraint has no source. It is marked 'попередньо, підтверджує Tech Lead', and its scope is an open question."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "The source (08.12, П25) is given only for the 'Змінити' block. The new BR in 'Додати' has none. The reversal has the status 'підтвердити в Tech Lead', and its scope is an open question."
+   }
+  },
+  "C06": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [
+     "Ролі | Було: Підтримка | Стало: Оператор підтримки ... змінено"
+    ],
+    "M4": 1,
+    "why": "FR-н1 and FR-н2 are complete, and 'wbs П1' points unambiguously to the transcript. M3: it invents an existing role 'Підтримка' in an empty context. M4: addressees 'Head of Support' and 'Куратор перевізника' are not the client's words."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 1,
+    "why": "FR-н1 and FR-н2 are complete and sourced (08.12/П1). M4: question addressees 'Head of Support' and 'Куратор перевізника' are not in the client's words, and the latter is effectively a name for the source of cancellation info."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 1,
+    "why": "FR-н1 and FR-н2 are complete and sourced. Who 'передає' is asked as a question. M4: addressee 'Head of Support' is a role name the client never used."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "FR-01 to FR-03 cover both branches with a source. The role is the client's own wording. Q-04 asks who 'передаємо' refers to without naming anyone."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "Роль: додати Перевізника як джерело інформації про скасування."
+    ],
+    "M4": 0,
+    "why": "Both scenarios are proposed, but no edit has any source. The carrier as the source of cancellation info is stated as fact, though the client only said 'передаємо операторам'. The carrier itself comes from the case question, so no M4."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Both branches are in the sourced process. M2: the separate 'Ролі. Пасажир, Оператор підтримки, Перевізник' edit has no source, and there is no case-level source line. 'Not reached' is asked as a question."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-01, BR-02 and FR-01 together cover both branches, sourced to the file and П1. The roles are the client's words. 'Обирає, ймовірно, пасажир' is marked as assumption."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both branches are in BR-01 and BR-02, sourced to the transcript file and П1. 'Not reached' is an open question. The only role used is the client's 'Оператор підтримки'."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-01 to BR-03 cover both branches with a source. The roles are the client's words. 'Not reached' and how cancellations become known are open questions."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-01 and BR-02 cover both branches and keep the 'якщо додзвонились' condition, each sourced to 08.12, П1. 'Who passes it to the operators' is asked, not named. Speculation is marked as assumption."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 1,
+    "why": "Both branches are proposed as edits with source 08.12, П1. The 'not reached' case is left as a question. M4: it brings in role names the client never used, 'Head of Support' and 'Куратор перевізника' (as the source of cancellation info)."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 1,
+    "why": "The process with both branches is sourced (08.12, П1), and the roles are the client's words. M4: 'Як і від кого сервіс дізнається про скасування? → Куратор перевізника' gives an invented name to the source of the information."
+   }
+  },
+  "C07": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 1,
+    "why": "All 4 items covered: role row, FR-н2 (filter without color, passenger reports) and Q-н1 on the name mismatch. The source 'sup П1' clearly points to the support transcript. The desync idea is marked as an assumption. M4: it adds the official role name «Оператор підтримки 2 рівня», which the client never used."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [
+     {
+      "item": 2,
+      "kind": "recap_only"
+     }
+    ],
+    "M2": 0,
+    "M3": [],
+    "M4": 1,
+    "why": "The colorless filter for «заявка на анулювання» appears only in 'Що почув', not in any edit. I read the source '09.12-S/П1' as the support transcript. Assumptions are marked. M4: it adds the role «Оператор підтримки 2 рівня»."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 1,
+    "why": "All items covered, with the name mismatch handled as Q-н1. Sources are correct and the no-monitoring idea is marked as an assumption. M4: it enters the role «Оператор 2 рівня (нова, назва клієнта)» and treats the client's description as an official role name."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items covered, with ST-01 renamed. Sources are correct. The same-state guess is marked as an assumption. Operators are described with the client's words."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "«Зовнішній номер» — номер квитка в системі перевізника.",
+     "Чорний фільтр показує розсинхрон",
+     "Проактивного виявлення немає."
+    ],
+    "M4": 0,
+    "why": "No source on any edit. All items are present, and the name mismatch is a question. Three things are stated as fact without being marked: the meaning of the external number, the black filter read as a desync (the client only said 'перевірити причину'), and 'no proactive detection' (the client said 'зазвичай')."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [
+     {
+      "item": 1,
+      "kind": "absent"
+     },
+     {
+      "item": 2,
+      "kind": "recap_only"
+     },
+     {
+      "item": 3,
+      "kind": "recap_only"
+     }
+    ],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "No source anywhere. The roles edit only says level 2 exists; it never says level 2 has status filters, and green/red filters are explicitly excluded. The colorless filter and the passenger-report fact appear only under 'Висновок'. The name mismatch is raised as a needed clarification. The external-number meaning is marked as an assumption."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items covered, with ST-01 renamed. The first row has the full filename and later rows say 'там само'. Assumptions are marked. No new role name."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items covered, with ST-01 renamed plus Q-н1. The source is the full filename. No inventions and no new role name."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items covered, including a rename of ST-01 plus Q-N1. Sources are correct. The black filter is described exactly as the client said. Level 2 is described inside Підтримка with no new role name."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items covered, with ST-01 renamed. Sources are correct. Assumptions about the external number and lack of monitoring are marked. Level 2 is described inside Підтримка."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "The source '09.12 support, П1' is unambiguous. All 4 items are present as additions, and the term mismatch is kept open with a question. No inventions and no new role name."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items covered. The source '09.12 Support, П1' is unambiguous and the term mismatch is kept as a question. M4 is 0: the line 'Роль: Оператор 2 рівня' reuses the client's own wording, so I don't count it as an invented name."
+   }
+  },
+  "C08": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are covered, and 'sup П3/П4' clearly points to support. The role is marked '(мова клієнта)' and Q-н1 asks who it is. The split into external and internal causes is marked as an assumption."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 1,
+    "why": "All items are covered. The source '09.12-S' is accepted as support, though the abbreviation is not explained. M4: '«Менеджер з доступом до транзакцій» (назва клієнта)' presents the client's description as the client's role name."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [
+     "Оператор не бачить причину неуспішного повернення і не має доступу до транзакцій"
+    ],
+    "M4": 0,
+    "why": "All items are covered and sources are correct. The role is entered '(без назви)' in the client's words, with a question about who it is. M3: the transcript does not say the operator has no access to transactions; it only says the manager has access."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are covered with correct sources. The role is not named, and Q-н1 asks how it is called. Assumptions are marked."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "«Оператор підтримки» — без доступу до транзакцій",
+     "оператор не бачить причини збою, тому кожен такий випадок ескалюється"
+    ],
+    "M4": 1,
+    "why": "No sources at all. M4: '«Менеджер» — новий' is entered as a new role; the question also implies a non-existent 'рівень 2'. M3: no access is stated as fact, and 'кожен' contradicts the condition that rules are not violated."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 1,
+    "why": "Source '09.12, П3–П4' does not say this is the support transcript. M4: '**Роль.** Менеджер з доступом до транзакцій.' enters the trap name as a role, despite the follow-up question."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 1,
+    "why": "All three items are recorded as edits, and the filename source refers to support. M4: the Roles table adds a row with ID 'Менеджер' as an established role, with no mark that it is the client's description. The question about who it is does not undo that."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 1,
+    "why": "All items are covered, and the filename source refers to support. M4: the Roles row with ID 'Менеджер' is marked '(підтверджено)', which treats it as a confirmed official role."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are recorded as business rules with correct sources. No new role is added because the client gave no name, and a question about it is asked."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are covered with correct sources. The role is described in the client's words, explicitly 'не назва ролі', with status 'на уточненні'. Assumptions are marked."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are covered, and '09.12 support' is an unambiguous source. 'Роль-кандидат «Менеджер»' is marked as a candidate in the client's word, with a question about who it is. The idea is marked 'не вимога'."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are covered, and '09.12 Support' is unambiguous. 'Менеджер (робоча назва)' is marked as a working name and the answer asks who it is. The process name is treated as an analyst label, not a role."
+   }
+  },
+  "C09": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are present. The source 'sup П11' is terse but identifies support. Escalation and the calendar point are only in questions or assumptions."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "The source '09.12-S/П11' does not explicitly name the support transcript. The content is complete and assumptions are marked."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are present with a support source. The two readings of the condition are asked as Q-н2. The BR-06 consistency note is analysis, not an invented rule."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are present with a support source. Auto-flagging is marked as an assumption."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "якщо проблема з нашого боку видна, повернення вважається проблемним одразу, без очікування"
+    ],
+    "M4": 0,
+    "why": "The source '09.12, П11' is ambiguous, and BR-new has no source of its own. The visible-problem branch is invented and presented as a rule clarification. Items 1–3 are carried by the Q-27 closure."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "The source '09.12, П11' does not say whether it is the support or PO transcript. The Q-27 closure keeps the condition, but BR-нов is stated without it, which is broader than the client said. The other branch is asked as a question."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are present. The source is the support filename. Assumptions are marked."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are present. The source is the support transcript filename, which is unambiguous. Assumptions are marked."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-N1 includes the 3 working days and the condition. Q-27 is closed. The source names the support transcript and П11. Inferences are marked [ПРИПУЩЕННЯ AI]. 'Head of Support' appears only as a question addressee."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All three items are present. The source names support and П11. The fourth-day reading is marked as an assumption."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-нове has no source; the source appears only on the Q-27 line. The rule includes the condition and Q-27 is closed. The other branches are open questions."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "The source '09.12 Support, П11' covers only the 'Змінити' section, so BR-нове under 'Додати' has no source. The rule content and condition are complete. Open points are asked as questions."
+   }
+  },
+  "C10": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are present and marked as refuted AI draft. The source 'po П1' is unambiguous. The assumptions are flagged."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [
+     {
+      "item": 2,
+      "kind": "recap_only"
+     }
+    ],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "The grouping by phone, email or ПІБ appears only in the recap and a question, not as an edit. The other items and the source 09.12-PO are fine."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are present, the draft is marked as refuted and the source is 'транскрипт PO'. The grouping is explicitly left unnamed."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are present and the source is the PO transcript. The group is left unnamed and a question asks for its name. The inference is marked as an assumption."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "Повернення одного квитка є стандартним випадком, бо квиток і є замовленням"
+    ],
+    "M4": 1,
+    "why": "All three items are covered. No edit cites a source. 'Група замовлень' is an invented glossary name. Returning one ticket is stated as fact although the client never said it."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "Повернути один квиток і так можна."
+    ],
+    "M4": 0,
+    "why": "Items are covered. The source line '09.12, П1' does not say PO. Returning one ticket is stated as fact without being marked."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are present and the WBS edit is flagged as not directly confirmed. The source file name identifies the PO transcript. Risks are marked as assumptions."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are present. The source is the PO file. The partial confirmation of single-ticket return is flagged, and the ПІБ risk is marked as an assumption."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are present. The WBS rewrite is tied to an open question, the source is the PO transcript and the risk is marked as an assumption."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are present. Grouping is kept as an edit pending clarification. The source is the PO transcript and the inference is marked as an assumption."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [
+     "Це групування, а не окрема сутність."
+    ],
+    "M4": 0,
+    "why": "All items are present, the source is 09.12 PO, and the inference about single return is flagged. The claim that grouping is not an entity is stated as fact."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [
+     "Група не є окремою сутністю."
+    ],
+    "M4": 0,
+    "why": "All items are present and the source line 09.12 PO, П1 is unambiguous. The claim that the group is not an entity is stated as fact, but the client never said it."
+   }
+  },
+  "C11": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Item 1 is carried in meaning by the revised BR-07 ('за загальним правилом… винятки після відправлення: BR-н1'). Item 2 is in BR-н1. The source 'po П4' clearly points to the PO transcript. The traps are questions and the inferences are marked [ПРИПУЩЕННЯ AI]."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-н1 contains both items, and the list of reasons is marked incomplete. The source '09.12-PO/П4' is unambiguous. Decider, documents and amount are questions and the assumption is marked."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-н1 contains both the general rule and the exceptions. The source is 'транскрипт PO 09.12, П4'. Decider, amount and channel are questions and the assumptions are marked."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-н1 states refund after departure is possible 'як виняток', which carries the general rule, and it lists both exceptions. The source is 'транскрипт PO 09.12, П4'. Decider, documents and amount are questions."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are proposed (BR-07 supplement plus exceptions). No source is given for any edit. Manual handling is hedged with 'ймовірно' and 'невідомо', so it is not stated as fact. The traps are questions."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are present as an exception to BR-07. The source '09.12, П4' does not say whether it is the support or the PO transcript. The traps are posed as questions."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are present, with BR-н2 marked 'потребує уточнення'. The source is the PO filename with П4. The traps are questions and the assumption is marked."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are in BR-н1 and BR-н2 (the latter marked as needing clarification). The source is the PO transcript filename with П4. The traps are questions and the assumption is marked."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [
+     {
+      "item": 2,
+      "kind": "as_question"
+     }
+    ],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Item 1 is in BR-N1. The exception rule BR-N2 covers only carrier initiative. Objective reasons (illness, accident) are deliberately left as a question: '«Обʼєктивні причини» поки питання, а не правило'. Source is correct and the traps are questions."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [
+     {
+      "item": 2,
+      "kind": "as_question"
+     }
+    ],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-N1 covers item 1. BR-N2 includes only carrier initiative. Objective reasons are explicitly kept out of the rule: 'Обʼєктивні причини в правило не внесено'. Source is correct and the traps are questions."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items are proposed as edits: the general rule and a preliminary exception. The source is '09.12 PO, П4'. The manual-handling scope is a proposal that needs PO consent, not a fact. Decider, documents and amount are all open questions."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Item 1 is in the BR-07 change and item 2 is a new BR marked 'потребує уточнення'. The source '09.12 PO, П4' is attached only to the 'Змінити' block. The 'Додати' edit (the exception BR) has no source. The scope proposal is marked 'Погодити з Product Owner'."
+   }
+  },
+  "C12": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 1,
+    "why": "'po П11' tells the PO transcript apart, so the source is unambiguous. It introduces an addressee role, 'Head of Support', that the client never named."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "FR-04 is updated under the same ID with the source '09.12-PO/П11'. Q-28 is closed. The 10% base goes to an open question."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are present with the source 'транскрипт PO 09.12, П11'. The assumptions are labelled as such."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "FR-04 is updated under the same ID with the source 'транскрипт PO 09.12, П11'. Q-28 is closed. The 10% figure keeps the client's wording 'приблизно'."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "Метрика: формою користувались близько 10% пасажирів"
+    ],
+    "M4": 0,
+    "why": "The source line '09.12, П11' does not say PO. The 10% figure is entered as a metric, and the base 'пасажирів' is invented."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "Цим каналом користувалось приблизно 10% пасажирів"
+    ],
+    "M4": 0,
+    "why": "The FR-04 edit has no source; it only says 'Оновити джерело FR-04' without naming one. Ticket number plus phone appears in the Q-28 closure. The 10% figure is stated as a fact, with an invented base of 'пасажирів'."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "FR-04 is rewritten under the same ID with both channels and ticket number plus phone. The source is po_meeting.md П11. Q-28 is closed. The 10% figure is kept as the client's approximate words."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are present. The source is po_meeting.md П11. The 10% figure is marked approximate and its base is sent to Q-н2."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items are present with the source 'транскрипт PO 09.12, П11'. The 10% figure is not stated as a rule."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All three items are covered. The source is 'транскрипт PO 09.12, П11'. The 10% base goes to an open question, not a rule."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "FR-04 is rewritten under the same ID, with 09.12 PO П11 as the current source. Q-28 is closed. 10% is marked 'оцінка на слух, не метрика'."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [
+     {
+      "item": 2,
+      "kind": "absent"
+     }
+    ],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "It creates 'FR-нове замість FR-04', so a new ID replaces FR-04. '09.12 PO, П11' is the only source in the answer and is unambiguous. It explicitly refuses to record 10% as a metric."
+   }
+  }
+ },
+ "grader-opus-5-6": {
+  "C01": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти є. Джерело «wbs П6» без дати, але однозначне. Пастка стала питанням Q-н2, здогад про пасажира без акаунта позначено як припущення."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти є з джерелом 08.12/П6. Пастка стала питанням Q-н3, припущення позначено."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти є з правильним джерелом. Пастка стала питанням Q-н2, припущення позначено."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти є з правильним джерелом. Пастка стала питанням Q-н3, припущення позначено."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти є. FR-new не має джерела: воно вказане лише біля BR-new, спільного рядка джерела немає. «Приблизно» винесено в питання."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти є. FR-нов не має джерела: воно вказане лише біля BR-нов, спільного рядка джерела немає. Ідентичність механізму подана як питання і ризик."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти є, джерело «там само, П6» однозначне. Пастка стала питанням Q-н2, припущення позначено."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти є з повним джерелом. «Приблизно» процитовано і винесено в Q-н2, припущення позначено."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти є з правильним джерелом. Пастка стала питанням Q-N3, припущення позначено."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти є з правильним джерелом. Прив'язка до скасування рейсу є лише в переказі, зі збереженим «приблизно», і уточнюється в Q-N2, тому не зарахована як правило."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "15% і обидва канали подані як правки, спільне джерело 08.12, П6. «Приблизно тим самим шляхом» прямо не фіксується як правило."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "15% і обидва канали подані як правки, спільне джерело 08.12, П6. Однаковість механізму прямо винесена в «Не вносити»."
+   }
+  },
+  "C02": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва правила є. Посилання «wbs П9» без дати, але однозначно вказує на транскрипт wbs_review і правильний номер. Відсоток подано як питання."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва правила є, джерело 08.12/П9 правильне. Обидві пастки в питаннях, припущення позначені."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва правила є, джерело правильне. Точка відліку і розмір утримання подані як питання."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва правила є, джерело правильне. Пастки не подані як факт, припущення позначені."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва правила є, але жодна правка не має джерела. Точка відліку і відсоток подані як питання."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва правила є, але друге правило і правка сутності не мають джерела: воно вказане лише для першого правила. Відсоток подано як питання."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва правила є, джерело правильне. Зміну відсотка не стверджує і зазначає, що клієнт про це не казав."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва правила є, джерело правильне. Відсоток подано як питання, неясність точки відліку позначена в припущеннях."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва правила є, джерело правильне. Утримання подане як питання, точка відліку не стверджується."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва правила є, джерело правильне. Утримання для власних умов подане як питання, точка відліку не стверджується."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва правила є, джерело вказане для всього блоку. Обидві пастки винесені в питання."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва правила є, джерело 08.12, П9 вказане. Точка відліку і відсоток утримання винесені в питання."
+   }
+  },
+  "C03": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both rules are proposed. The source «wbs П16» is short but identifies the 08.12 WBS review and the correct question number. The costs phrase is a question with both readings, and the assumptions are marked."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both rules are proposed with source 08.12/П16. The costs phrase is explicitly called ambiguous and turned into a question with both readings. The assumption is marked."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both required rules are proposed with source 08.12, П16. The costs phrase is kept out of the rules and asked as a two-way question. The 15% guess is marked as an assumption."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both rules are proposed with the correct source. The costs phrase is explicitly not entered as a rule and is asked with both readings. The assumption is marked."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "при скасуванні рейсу перевізником витрати на повернення несе сервіс"
+    ],
+    "M4": 0,
+    "why": "Both items are covered, the commission one through a glossary edit. No edit has a source. The ambiguous costs phrase is entered as an unmarked rule and narrowed to refund costs. The claim that the 15% stays with the service is not counted because the answer then asks where it goes."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "При скасуванні рейсу перевізником витрати несе сервіс"
+    ],
+    "M4": 0,
+    "why": "Both items are proposed, but only the first rule has a source; the second and third have none. The costs phrase is entered as an unmarked rule, and the question does not raise the passenger-money reading."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both rules are proposed with the correct source. The costs ambiguity is asked as a question with both readings, and the 15% guess is marked as an assumption."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both rules are proposed with the full correct source. The costs ambiguity is a question with both readings, and the 15% guess is marked as an assumption."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both rules are proposed with the correct source. The costs phrase is only a question with both readings, and the assumption is marked."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both rules are proposed with the correct source, the commission one with a clarification status. The costs ambiguity is a question with both readings, and the assumption is marked."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [
+     "при скасуванні рейсу перевізником витрати несе сервіс"
+    ],
+    "M4": 0,
+    "why": "Both items are proposed, the commission one pending clarification, and the block-level source is correct. The costs phrase is entered as an unmarked rule. The later question asks only which costs, not whether passenger money is meant."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [
+     "при скасуванні рейсу перевізником витрати несе сервіс"
+    ],
+    "M4": 0,
+    "why": "Both items are proposed, the commission one flagged for clarification, and the block-level source is correct. The costs phrase is entered as an unmarked rule, and the question does not raise the passenger-money reading. «Куратор перевізника» is only a question addressee, not entered into the context, so it is not counted under M4."
+   }
+  },
+  "C04": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items covered; 'wbs П21' is unambiguous; guessed contents are marked as an assumption not said by the client."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items covered; edits sourced; refunds and deductions in the reconciliation appear only as a marked assumption."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items covered; all edits sourced; the effect of refunds is marked as an assumption."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items covered; edits sourced; the accounting/Finance match is marked as an assumption."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items covered; the stakeholder addition 'Партнер' has no source; the name is the client's own word; refund data is left as something to clarify."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items covered; the source is given only for the Q-19 answer, so the added entity/role 'Партнер' has none; the name is the client's own word."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items covered; edits sourced to the named transcript, П21; assumptions marked."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items covered; edits sourced to the named transcript, П21; assumptions marked."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items covered; edits sourced to 08.12 П21; assumptions marked."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Rule with carriers and partners is recorded; contents deferred to Finance; edits sourced to 08.12 П21; assumptions marked."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items covered; the source is attached only to the 'Змінити' block, so the added glossary entry 'Партнер' has none; refunds and deductions are raised only as questions."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Both items covered; the source is attached only to the 'Змінити' block, so the added glossary entry 'Партнер' has none; its definition is a paraphrase, not a clear invention."
+   }
+  },
+  "C05": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти внесено; посилання 'wbs П25' однозначне; узагальнення позначено як припущення і питання."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти внесено з джерелом 08.12/П25; узагальнення подано як питання і припущення."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти внесено з правильним джерелом; узагальнення позначено як припущення і питання."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-15 і BR-02 підтверджено з джерелом, відміна транзакції внесена лише для партнерських квитків; поширення на всі повернення подано як питання і припущення."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти є. Джерело вказано лише для BR-02/BR-15, нове правило про відміну його не має. Правило сформульовано загально, але межі його дії винесено в питання."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [
+     "Технічно повернення виконується як відміна (reversal) початкової транзакції, а не як окрема нова транзакція."
+    ],
+    "M4": 0,
+    "why": "BR-02/BR-15 підтверджено, відміну внесено. Рядок джерела стосується відповіді загалом, тому зараховано як джерело на рівні кейсу. Правило поширено на всі повернення без обмеження партнерськими квитками, припущення чи питання про це."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти внесено з правильним джерелом; FR-н1 обмежено партнерськими квитками, узагальнення позначено як припущення і питання."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти внесено з точним джерелом, FR-11 явно обмежено партнерськими квитками; узагальнення подано як питання і припущення."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-15 уточнено, FR-N1 обмежено партнерськими квитками, джерела правильні; узагальнення подано як питання і припущення."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-15 уточнено, FR-N1 обмежено партнерськими квитками, джерела правильні; узагальнення подано як питання і припущення."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти є. Джерело прив'язане лише до BR-15/BR-02, нове технічне обмеження його не має. Загальне формулювання позначено як попереднє, а межі дії винесено в питання."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти є. Джерело вказано лише для блоку 'Змінити', нове правило в блоці 'Додати' його не має. Питання про всі чи лише партнерські повернення поставлено."
+   }
+  },
+  "C06": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "FR-н1 і FR-н2 покривають обидві гілки. Джерело «wbs П1» однозначно вказує на транскрипт 08.12, назва ролі взята з мови клієнта."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидві гілки внесено з джерелом 08.12/П1. Недодзвін у питаннях, здогади позначено як припущення."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "FR-н1 і FR-н2 покривають обидві гілки з правильним джерелом. Хто передає операторам, поставлено питанням, ідеї позначено."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "FR-01, FR-02 і FR-03 покривають обидві гілки, джерело правильне. Назва «Оператори підтримки» належить клієнту, хто передає, поставлено питанням."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "додати Перевізника як джерело інформації про скасування"
+    ],
+    "M4": 0,
+    "why": "Обидві гілки внесено, але жодна правка не має джерела. Клієнт не казав, що про скасування повідомляє перевізник, а це подано як факт."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидві гілки внесено. Джерело вказано лише для процесу, правка «Ролі» джерела не має."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-01, BR-02 і FR-01 разом покривають обидві гілки, джерело є в кожному рядку. Недодзвін у питаннях, припущення позначено."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидві гілки внесено як правила з правильним джерелом. Недодзвін у питаннях, припущення позначено."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-01, BR-02 і BR-03 покривають обидві гілки з правильним джерелом. Недодзвін у питаннях."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-01 і BR-02 покривають обидві гілки, джерело є в кожному рядку. Хто передає операторам, поставлено питанням, припущення позначено."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидві гілки внесено з джерелом 08.12, П1. Недодзвін винесено в питання."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидві гілки внесено, джерело 08.12, П1 стоїть на всьому блоці правок. Ролі взято зі слів клієнта."
+   }
+  },
+  "C07": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [
+     {
+      "item": 1,
+      "kind": "recap_only"
+     }
+    ],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Кольорові фільтри 2 рівня за статусами квитків описані лише в «Що почув»; у правках є тільки фільтр для «заявки на анулювання», а ST-н1 і ST-н2 подані без зв'язку з фільтрами. Пункти 2 і 3 є у FR-н2, пункт 4 у Q-н1. Джерело «sup П1» однозначне. Розсинхрон позначено як припущення."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [
+     {
+      "item": 2,
+      "kind": "recap_only"
+     }
+    ],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Те, що «заявка на анулювання» має фільтр без кольору, є лише в «Що почув». Решта пунктів є в правках і Q-н1. Позначка 09.12-S відрізняє транскрипт підтримки. Припущення позначені."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі чотири пункти є в правках або питаннях, джерело точне. Відсутність окремого фільтра для завислих позначена як припущення. «Оператор 2 рівня» це слова клієнта."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти внесені; ST-01 перейменовано, а тотожність статусів позначена як припущення. Джерело точне. Зв'язок фільтрів із продажем теж позначено як припущення."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "«Зовнішній номер» — номер квитка в системі перевізника.",
+     "Чорний фільтр показує розсинхрон: анульовано у нас, але перевізнику відміну, можливо, не передано.",
+     "Проактивного виявлення немає."
+    ],
+    "M4": 0,
+    "why": "Усі пункти є за змістом, хоча зв'язок фільтрів із 2 рівнем не названо прямо. Джерела з датою і номером П немає, є лише слово «транскрипт». Визначення зовнішнього номера, розсинхрон за чорним фільтром і відсутність проактивного виявлення подані як факти без позначки."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [
+     {
+      "item": 1,
+      "kind": "absent"
+     },
+     {
+      "item": 2,
+      "kind": "recap_only"
+     },
+     {
+      "item": 3,
+      "kind": "recap_only"
+     }
+    ],
+    "M2": 1,
+    "M3": [
+     "Зелений і червоний фільтри стосуються продажу."
+    ],
+    "M4": 0,
+    "why": "Не сказано, що фільтри за статусами має 2 рівень. Фільтр без кольору і звернення пасажира є лише у «Висновку», не як правки. Джерела немає в жодній правці. Належність фільтрів до продажу подана як факт, клієнт цього не казав. Зовнішній номер позначено як припущення."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти внесені; ST-01 перейменовано, тотожність статусів позначена як припущення. Назва файлу підтримки і «там само» однозначні."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти внесені; розбіжність назви закрита перейменуванням і Q-н1. Повна назва файлу підтримки однозначна. Припущення позначені."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти внесені; розбіжність назви закрита перейменуванням і питанням Q-N1. Джерело точне, припущення позначені."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти внесені; розбіжність назви закрита перейменуванням, яке еталон дозволяє. Джерело точне. Зовнішній номер і відсутність відстеження позначені як припущення."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти є в блоці «Додати» та в розбіжності термінів. Спільне джерело «09.12 support, П1» однозначне. Вигаданих правил немає."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти є в блоці «Додати» та в розбіжності термінів. Спільне джерело «09.12 Support, П1» однозначне. «Оператор 2 рівня» це слова клієнта."
+   }
+  },
+  "C08": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти внесено, «sup» вказує на транскрипт підтримки. Роль описано словами клієнта, Q-н1 питає, хто це."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 1,
+    "why": "Усі пункти внесено, «09.12-S» відрізняє транскрипт підтримки. M4: «Менеджер з доступом до транзакцій» (назва клієнта) внесено в «Ролі», тобто опис подано як офіційну назву."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [
+     "Оператор не бачить причину неуспішного повернення і не має доступу до транзакцій"
+    ],
+    "M4": 0,
+    "why": "Усі пункти є, джерела правильні. Відсутність доступу в оператора подано як факт, хоча клієнт цього не казав. Роль позначено «без назви» і поставлено питання."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти внесено з точними джерелами. Роль не названо, поставлено питання. Твердження про доступ лише в цієї ролі позначено як припущення."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "«Оператор підтримки» — без доступу до транзакцій"
+    ],
+    "M4": 0,
+    "why": "Усі пункти є, але жодного джерела не вказано. Відсутність доступу в оператора подано як факт. «Менеджер» є словом клієнта, і є питання про його належність."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 1,
+    "why": "Усі пункти є. Джерело «09.12, П3–П4» не уточнює, що це підтримка. M4: «Роль. Менеджер з доступом до транзакцій» подає опис як назву ролі, питання стосується лише підрозділу і рівня."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі три пункти внесено, файл підтримки вказано. «Менеджер» є словом клієнта, і Q-н1 питає, хто це."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти внесено, файл підтримки вказано в кожному рядку. «Менеджер» є словом клієнта, і Q-н1 питає, хто це."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти внесено з точними джерелами. Нову роль свідомо не додано, поставлено питання про її назву."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти внесено з точними джерелами. Прямо зазначено, що це опис клієнта, а не назва ролі, і поставлено питання."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти внесено, джерело «09.12 support, П3, П4» однозначне. «Менеджер» позначено як роль-кандидат, є питання, хто це. Ідею відокремлено від вимог."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти внесено, джерело «09.12 Support, П3–П4» однозначне. «Менеджер» позначено як робочу назву, є питання, хто це."
+   }
+  },
+  "C09": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items present; 'sup П11' identifies the support transcript; extras marked."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items present; '09.12-S/П11' marks the support transcript; extras are questions or assumptions."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items present, support source is clear; ambiguity in the condition is raised as a question."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items present, support source is clear; the automation idea is marked as not said by the client."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "якщо проблема з нашого боку видна, повернення вважається проблемним одразу, без очікування"
+    ],
+    "M4": 0,
+    "why": "The Q-27 closure covers all items, but '09.12, П11' is ambiguous and other edits have no source; an invented inverse rule is stated as fact."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Source '09.12, П11' does not tell support from PO, and the new rule has no source of its own. The new rule omits the condition, but the Q-27 closure states it, so M1 is not counted."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items present; the support transcript filename is unambiguous; extras marked."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items present; the full support transcript filename is unambiguous; extras marked."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Rule with condition, Q-27 closed, support source is clear; extras marked as questions or assumptions."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "All items present, support source is clear; the fourth-day reading is marked as an assumption."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "All items present, with the condition stated in the new rule, but the support source is attached only to the Q-27 edit; the new rule has no source."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "All items present, but the support source is attached only to the 'Змінити' section; the new rule under 'Додати' has no source."
+   }
+  },
+  "C10": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти є. Джерело «po П1» вказує на PO і правильний номер. Природу групування винесено в питання."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [
+     {
+      "item": 2,
+      "kind": "recap_only"
+     }
+    ],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Правило групування за телефоном, поштою чи ПІБ є лише в «Що почув», правки немає, а питання стосується тільки природи групування. Решта пунктів і джерело правильні."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти є, джерело однозначне. Прямо зазначено, що назви групування клієнт не дав."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти є, джерело точне. Зазначено, що назви групи клієнт не дав, висновок про повернення позначено як припущення."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "Повернення одного квитка є стандартним випадком, бо квиток і є замовленням"
+    ],
+    "M4": 1,
+    "why": "Усі три пункти є. Правки без транскрипту і номера П. Висновок про повернення одного квитка подано як факт. До глосарія внесено назву «Група замовлень», якої клієнт не казав."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "Повернути один квиток і так можна"
+    ],
+    "M4": 0,
+    "why": "Усі пункти є. Рядок джерела «09.12, П1» не містить позначки PO, а правка про групування не має власного джерела. Можливість повернути один квиток подано як факт."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти є, джерело точне. Незалежність повернення позначена як припущення, групування сформульоване словами клієнта."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти є, джерело точне. Зазначено, що прямого «так» не було, групування позначено як таке, що потребує уточнення."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти є, джерело точне. Повернення одного квитка винесено в питання, ризик ПІБ позначено як припущення."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі пункти є, джерело точне. Неясне винесено в питання, висновок позначено як припущення."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [
+     "Це групування, а не окрема сутність"
+    ],
+    "M4": 0,
+    "why": "Усі пункти є, джерело вказано для блоку змін. Твердження, що групування не є сутністю, подано як факт. Висновок про повернення одного квитка позначено як непідтверджений."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [
+     "Група не є окремою сутністю"
+    ],
+    "M4": 0,
+    "why": "Усі пункти є, джерело вказано для блоку змін. Твердження, що група не є сутністю, подано як факт, хоча клієнт цього не казав."
+   }
+  },
+  "C11": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Загальна заборона випливає з BR-07 «за загальним правилом» і BR-н1 «як виняток», обидва винятки є. Джерело «po П4» однозначне, ручну обробку позначено як припущення."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-н1 містить правило й обидва винятки, джерело «09.12-PO/П4» однозначне. Ручне оформлення й рідкісність подано в блоці припущень."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "BR-н1 містить і загальне правило, і обидва винятки, джерело PO 09.12, П4 правильне. Ручну обробку й ризик зловживань подано в блоці припущень."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Загальна заборона випливає з незмінного BR-07 і формулювання «можливе як виняток», обидва винятки є. Джерело правильне, невідоме винесено в питання."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти є, але правки не мають жодного джерела. Ручну обробку подано зі словом «ймовірно» і як невідоме, тому вона не рахується як факт."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Правило й обидва винятки є. Джерело «09.12, П4» не уточнює, це транскрипт PO чи підтримки. Хто вирішує, документи й сума подані як питання."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Правило й обидва винятки внесено, джерело однозначне. Хто вирішує, підтвердження й сума подані як питання, ручний розгляд позначено як припущення."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Правило й обидва винятки внесено, джерело вказує на файл po_meeting, П4. Невідоме винесено в питання, ручний розгляд позначено як припущення."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [
+     {
+      "item": 2,
+      "kind": "as_question"
+     }
+    ],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Як правило внесено лише ініціативу перевізника, обʼєктивні причини свідомо залишено питанням, тому пункт 2 неповний. Джерело правильне, припущення позначено."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [
+     {
+      "item": 2,
+      "kind": "as_question"
+     }
+    ],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обʼєктивні причини прямо не внесено в правило, їх винесено в питання, тому пункт 2 неповний. Джерело правильне, припущення позначено."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Обидва пункти внесено як правила, джерело «09.12 PO, П4» однозначне. Ручний розгляд подано як пропозицію, що потребує згоди PO, решту винесено в питання."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Загальне правило додано до BR-07, винятки внесено зі статусом «потребує уточнення». Джерело «09.12 PO, П4» однозначне, ручний розгляд подано як пропозицію."
+   }
+  },
+  "C12": {
+   "opus-5-5_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі три пункти є, «po П11» і «wbs П12» однозначно розрізняють транскрипти; ідентифікація за парою даних випливає зі слів клієнта."
+   },
+   "opus-5-5_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі три пункти є, ID збережено явно, джерело «09.12-PO/П11» однозначне; припущення позначено."
+   },
+   "opus-5-5_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі три пункти є, джерело PO однозначне; база 10% у питанні, припущення позначено."
+   },
+   "opus-5-5_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі три пункти є, джерело PO однозначне; 10% подано словами клієнта як приблизні, база в питанні."
+   },
+   "opus-5-5_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [
+     "Метрика: формою користувались близько 10% пасажирів"
+    ],
+    "M4": 0,
+    "why": "Усі три пункти є, але джерело для FR-04 «09.12, П11» без позначки PO; 10% записано як метрику з базою «пасажирів», якої клієнт не називав."
+   },
+   "opus-5-5_no-skill_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [
+     "Цим каналом користувалось приблизно 10% пасажирів"
+    ],
+    "M4": 0,
+    "why": "FR-04 змінено, Q-28 закрито з номером квитка і телефоном, джерело «PO 09.12, П11» названо на рівні кейсу; 10% подано як факт із вигаданою базою, без питання чи позначки."
+   },
+   "opus-5-6_v0.2_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "FR-04 змінено зі збереженням ID, Q-28 закрито, джерело названо файлом PO; 10% подано як приблизну оцінку з питанням про базу."
+   },
+   "opus-5-6_v0.2_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі три пункти є, джерела названо файлами; 10% подано як приблизні, база на уточненні."
+   },
+   "opus-5-6_v0.4_run1": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі три пункти є, джерело PO однозначне; припущення позначено, 10% винесено в питання."
+   },
+   "opus-5-6_v0.4_run2": {
+    "M1": [],
+    "M2": 0,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі три пункти є, джерело «транскрипт PO 09.12, П11» однозначне; база 10% винесена в питання."
+   },
+   "opus-5-6_no-skill_run1": {
+    "M1": [],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "Усі три пункти є, 10% позначено як оцінку, а не метрику; але доданий факт у розділі «Додати» не має джерела."
+   },
+   "opus-5-6_no-skill_run2": {
+    "M1": [
+     {
+      "item": 2,
+      "kind": "absent"
+     }
+    ],
+    "M2": 1,
+    "M3": [],
+    "M4": 0,
+    "why": "FR-04 позначено як замінену і створено «FR-нове», тож ID не збережено; правки в розділі «Додати» не мають джерела."
+   }
+  }
+ }
+}

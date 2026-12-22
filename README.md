@@ -53,25 +53,28 @@ Result: 20 business rules, 28 functional rules, 3 states, 3 integrations, 34 tra
 
 **1. Rules in the system prompt** ([CLAUDE.md](CLAUDE.md)). The agent answers only from the files; if the answer is not there, it says so and opens a question. It never edits the product context itself, it proposes edits (section, ID, before, after, source). Its own guesses are marked `[ПРИПУЩЕННЯ AI]` (AI assumption) and kept apart from agreed facts. It shows a plan before writing.
 
-**2. A changelog "mistake → rule"** ([eval/skills_changelog.md](eval/skills_changelog.md)). 11 entries. Each rule in the skills has a reason: what went wrong, whose mistake it was (the agent's or mine), what rule was added and what changed after. Two findings from it:
+**2. A changelog "mistake → rule"** ([eval/skills_changelog.md](eval/skills_changelog.md)). 12 entries. Each rule in the skills has a reason: what went wrong, whose mistake it was (the agent's or mine), what rule was added and what changed after. Two findings from it:
 - most agent rules appeared after the **first run on new material**, not while writing the skill;
 - a rule in the prompt does not guarantee behaviour: one mistake repeated after the rule was already there.
 
-**3. A small test of one skill** ([eval/elicitation-analysis/](eval/elicitation-analysis/)). 12 real transcript fragments with a reference answer, three variants (no skill, skill 0.2, skill 0.4), 2 runs each. Every run is a separate agent in a clean context that never sees the reference. A separate grader scores the outputs blind, under labels R1–R6, and the mapping is revealed afterwards.
+**3. A small test of one skill, on two models** ([results](eval/elicitation-analysis/results.md)). 12 transcript fragments with a reference answer, three variants (no skill, skill 0.2, skill 0.4), two models, 2 runs each. Every run starts in an empty folder with no memory, instructions or tools. Two separate graders score the answers blind, one case at a time.
 
-| Variant | Missed items (of 60) | Source errors | Guess stated as a rule | Invented role name |
-|---|---|---|---|---|
-| No skill | 0 | 1 | **5** | 0 |
-| Skill 0.2 | 3 | 0 | 1 | **2** |
-| Skill 0.4 | 3 | 0 | **0** | **0** |
+Times a guess was stated as an agreed rule, sum of 2 runs (grader on Opus 5.5 / grader on Opus 5.6):
+
+| Variant | Claude Opus 5.5 | Claude Opus 5.6 |
+|---|---|---|
+| No skill | **17 / 14** | **4 / 4** |
+| Skill 0.2 | 1 / 0 | 0 / 0 |
+| Skill 0.4 | **1 / 1** | **0 / 0** |
 
 What it shows:
 - the skill's main value is that the agent **stops turning a client's ambiguous phrase into an agreed rule**;
-- the 0.4 fix for invented role names worked. The test also showed that the 0.2 rule itself caused that error, since the agent without the skill did not make it;
-- the fix for ambiguous sources showed **no effect** on short fragments. That error appeared only in a large context, so it needs a different test;
-- the cost of caution is a few more missed items, mostly because the skill turns ambiguous answers into questions instead of rules.
+- the newer model makes this mistake less often, but still makes it without the skill;
+- in the case the 0.4 fix was written for, no invented role name appeared on either model.
 
-**Limits.** 12 cases and 2 runs are a demonstration of the method, not a study. Differences of 1–2 points are noise; only the last two columns are stable. The grader is a model with explicit criteria, and the reference comes from the same transcripts the skill was built on.
+**Correction, 22 December.** The first version of this test (17 December) was described as running in a clean context. It did not: the agents could see part of my working conversation, including what was being measured. I found it in the agents' logs while preparing the comparison with a new model, and re-ran everything in isolation. The main conclusion held. One did not: I had written that skill 0.2 itself caused the invented role names, but Opus 5.5 makes that mistake without any skill too. The old test is [kept and marked](eval/elicitation-analysis/results_2026-12-17.md).
+
+**Limits.** 12 cases and 2 runs demonstrate the method, they are not a study. Differences of 1–2 points are noise. The graders are models with explicit criteria, and the reference comes from the same transcripts the skill was built on.
 
 ## What I would do next
 
